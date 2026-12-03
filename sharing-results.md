@@ -1,3 +1,7 @@
+---
+nav_order: 6
+---
+
 # Sharing results
 
 ## Embedding maps and charts

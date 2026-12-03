@@ -1,3 +1,7 @@
+---
+nav_order: 5
+---
+
 # Using Whaley
 
 Whaley is the platform's AI assistant. It can answer questions about your data and take actions on your behalf in the workflow canvas.
